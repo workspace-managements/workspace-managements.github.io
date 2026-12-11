@@ -36,7 +36,7 @@
   gate.innerHTML = `<form><h1>Project Management</h1><p id="gateHint">Sign in to open your projects. Your data syncs across devices.</p>
     <input id="gEmail" type="email" placeholder="Email" autocomplete="username" required>
     <input id="gPass" type="password" placeholder="Password (min 6 characters)" autocomplete="current-password" required minlength="6">
-    <div class="msg" id="gMsg"></div><button id="gGo" type="submit">Sign in</button><button type="button" class="alt" id="gSwap">New here? Create account</button></form>`;
+    <div class="msg" id="gMsg"></div><button id="gGo" type="submit">Sign in</button><button type="button" class="alt" id="gSwap" hidden>New here? Create account</button></form>`;
   document.documentElement.appendChild(gate);
   let creating = false;
   const $ = id => document.getElementById(id);
