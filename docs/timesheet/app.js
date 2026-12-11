@@ -76,7 +76,7 @@ function initialState() {
       id: code, code, name, type,
       tasks: lines.map(parseTaskLine).map(({name, group}, i) => ({id: code + "-" + (i + 1), name, group, status: "", due: "", owner: "", multiplier: 1}))
     })),
-    jobTypes: [...DEFAULT_JOBS], weeks: {}, recent: [], favorites: [], history: [], plans: [], prices: structuredClone(DEFAULT_PRICES), gvPrices: [...DEFAULT_GV_PRICES], privatePrices: [...DEFAULT_PRIVATE_PRICES], templates: structuredClone(DEFAULT_TEMPLATES)
+    jobTypes: [...DEFAULT_JOBS], weeks: {}, recent: [], favorites: [], history: [], plans: [], prices: DEFAULT_PRICES.length ? structuredClone(DEFAULT_PRICES) : Object.entries(VERSION_PRICES).map(([name, price]) => name + " | " + price), gvPrices: [...DEFAULT_GV_PRICES], privatePrices: [...DEFAULT_PRIVATE_PRICES], templates: structuredClone(DEFAULT_TEMPLATES)
   };
 }
 
